@@ -9,6 +9,6 @@
 !README.md
 !.gitignore
 !init.sh
-/nemu
 /abstract-machine
 /fceux-am
+/nemu
